@@ -165,7 +165,7 @@ function playView(){
       <div class="count">${S.i+1}/${S.total}</div>
     </div>
     ${S.streak>=3?`<div class="row" style="margin-bottom:8px"><span class="streak" role="status">${u('streak')} ×${S.streak}</span></div>`:''}
-    <section class="qcard play">
+    <section class="qcard play${done?' done':''}">
       <div class="qside">
         ${coach(S.level==='kecil'?84:68)}
         <div class="qtext ${q.big?'qbig':''}">${q.text}</div>

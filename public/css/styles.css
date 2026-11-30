@@ -805,3 +805,56 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #installhelp p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
 #installhelp .btn{width:100%}
 .ih-ico{display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:6px;background:var(--track);font-size:.85em}
+
+/* =====================================================================
+   HP: ukuran tulisan mengikuti lebar layar + penjelasan lebih ringkas
+   (mis. Galaxy A53 = 412px → ±13,8px; HP 360px → 13px)
+   ===================================================================== */
+@media (max-width:480px){
+  html{font-size:clamp(13px, 3.35vw, 14.5px)}
+  html[data-size="l"]{font-size:clamp(14.5px, 3.8vw, 16.5px)}
+  html[data-size="xl"]{font-size:clamp(16px, 4.3vw, 18.5px)}
+  /* halaman penjelasan */
+  .qcard{padding:12px 10px;gap:10px}
+  .coach{gap:8px}
+  .coach .mascot{width:46px;height:46px}
+  .say{font-size:.8rem;padding:6px 10px;line-height:1.35}
+  .thead{padding-bottom:8px;gap:10px}
+  .thead .tile{width:36px;height:36px;font-size:1rem}
+  .thead h2{font-size:1.1rem}
+  .thead .tt span{font-size:.78rem}
+  .stage{min-height:0;padding:4px}
+  .stage-svg{max-height:200px}
+  .gstage svg.guide{max-height:210px}
+  .cap,html[data-level="kecil"] .cap{font-size:1rem;min-height:0;line-height:1.35;gap:4px}
+  .anim{gap:8px}
+  .anim .btn{min-height:40px;font-size:.82rem}
+  .anim .btn.voice{min-height:36px;font-size:.8rem}
+  .adots span{width:9px;height:9px}
+  .mixnote{font-size:.8rem;gap:4px}
+  .sec{padding:8px 10px 10px;line-height:1.45;border-left-width:4px}
+  .sec h3{font-size:.95rem;margin-bottom:3px}
+  .sec p,.sec li{font-size:.88rem}
+  .sec ol li{padding-left:1.9em}
+  .sec ol li+li{margin-top:5px}
+  .ex{padding:10px;gap:8px}
+  .ex .st{padding:6px 10px;font-size:.88rem}
+  /* soal & penjelasan jawaban */
+  .qtext{font-size:1.1rem}
+  .qtext.qbig,.qbig{font-size:1.7rem}
+  html[data-level="kecil"] .qtext{font-size:1.2rem}
+  .fb{font-size:.86rem;padding:9px 11px;line-height:1.45}
+  .fb b.t{font-size:.98rem}
+  .fb ol li+li{margin-top:5px}
+  .fb .note{font-size:.84rem}
+  .key{min-height:46px;font-size:1.25rem}
+  .answer{font-size:1.6rem;min-height:50px}
+  /* setelah menjawab, papan angka tidak dipakai lagi: sembunyikan agar penjelasan langsung terlihat */
+  .qcard.play.done .pad,.qcard.play.done .answer,.qcard.play.done .glabel{display:none}
+  .qcard.play.done .choices{gap:8px}
+  .qcard.play.done .choice{min-height:46px}
+  .ccap{font-size:.86rem}
+  .cpaper{padding:6px}
+}
+@media (max-width:360px){ .coach .mascot{width:40px;height:40px} .stage-svg{max-height:180px} }
+@media (max-width:480px){ .fb{font-size:.92rem} .fb b.t{font-size:1rem} .sec p,.sec li{font-size:.92rem} .say{font-size:.84rem} }
