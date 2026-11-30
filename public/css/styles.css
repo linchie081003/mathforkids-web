@@ -736,3 +736,55 @@ html[data-level="lanjut"] h1,html[data-level="lanjut"] h2,html[data-level="lanju
 .ckey.eq{grid-row:span 2;background:var(--accent);color:#fff;box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 62%,#000)}
 .btn.calcgo{margin-top:10px;width:100%;background:color-mix(in srgb,var(--sun) 28%,var(--card))}
 @media (max-width:480px){ .ckey{min-height:48px;font-size:1.2rem} .cctl .btn{padding:0 10px;font-size:.85rem} .cexpr{font-size:1.4rem} }
+
+/* =====================================================================
+   HP: ukuran tulisan lebih kecil dan rapi
+   ===================================================================== */
+/* cegah browser HP memperbesar tulisan secara otomatis (font boosting) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:480px){
+  html{font-size:15px}
+  html[data-size="l"]{font-size:17px}
+  html[data-size="xl"]{font-size:19.5px}
+  body{line-height:1.5}
+  h1{font-size:1.5rem}
+  .hero h1,html[data-level="kecil"] .hero h1{font-size:1.2rem;line-height:1.2}
+  .hero p{font-size:.84rem}
+  .strand{font-size:1.05rem;margin:16px 0 8px}
+  .topic{padding:12px}
+  .topic .nm{font-size:1rem}
+  .topic .ds{font-size:.78rem}
+  .tile{width:40px;height:40px;font-size:1.1rem;border-radius:12px}
+  html[data-level="kecil"] .tile{width:44px;height:44px}
+  .qcard{gap:12px}
+  .qtext{font-size:1.15rem}
+  .qtext.qbig,.qbig{font-size:1.85rem}
+  html[data-level="kecil"] .qtext{font-size:1.3rem}
+  .say{font-size:.82rem;padding:7px 12px}
+  .answer{font-size:1.8rem;min-height:54px}
+  .key{min-height:50px;font-size:1.35rem}
+  html[data-level="kecil"] .key{min-height:54px}
+  .choice{min-height:62px;font-size:1.6rem}
+  .choices.small .choice{font-size:1.05rem;min-height:56px}
+  .btn{min-height:46px;font-size:.95rem;padding:0 18px}
+  .fb{font-size:.9rem;padding:10px 12px}
+  .sec{padding:10px 12px 12px}
+  .sec h3{font-size:1rem}
+  .sec p,.sec li{font-size:.92rem}
+  .cap{font-size:1.1rem}
+  html[data-level="kecil"] .cap{font-size:1.2rem}
+  .glabel b{font-size:1.1rem}
+  .lead{font-size:.92rem}
+  .score{font-size:2.4rem}
+  .bigstars{font-size:2.6rem}
+  .ccap{font-size:.9rem}
+  .calcbanner .cbt b{font-size:1rem}
+  .calcbanner .cbt span{font-size:.78rem}
+}
+@media (max-width:360px){
+  html{font-size:14px}
+  html[data-size="l"]{font-size:16px}
+  html[data-size="xl"]{font-size:18px}
+}
+@media (max-width:480px){ .panel .levels .level span{font-size:.72rem} .levels .level b{font-size:.9rem} .plabel{font-size:.78rem} }
+@media (max-width:360px){ .panel .levels .level span{font-size:.68rem} }
