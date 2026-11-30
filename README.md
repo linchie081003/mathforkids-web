@@ -42,3 +42,8 @@ public/js/tools/         kalkulator bersusun
 public/js/main.js        alur latihan, tombol & keyboard
 server.js                dev server + proxy /api
 ```
+
+## Deploy (Render Static Site)
+Didefinisikan di `render.yaml` milik repo **mathforkids-api**. Saat build, `public/config.js` ditulis ulang
+dari variabel `API_URL` (alamat API), sehingga web memanggil API di alamat tersebut.
+Secara lokal `config.js` kosong, artinya API berada di alamat yang sama.

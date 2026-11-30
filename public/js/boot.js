@@ -33,7 +33,8 @@
   const lsSet = v => { try{ v==null ? localStorage.removeItem(KEY) : localStorage.setItem(KEY, v); }catch(e){} };
 
   async function api(path, opt={}){
-    const res = await fetch('/api'+path, { method: opt.method||'GET',
+    const base = String(window.HB_API_BASE||'').replace(/\/+$/,'');   // dari config.js; kosong = alamat yang sama
+    const res = await fetch(base+'/api'+path, { method: opt.method||'GET',
       headers: opt.body ? {'Content-Type':'application/json'} : undefined,
       body: opt.body ? JSON.stringify(opt.body) : undefined });
     if(res.status===204) return null;
